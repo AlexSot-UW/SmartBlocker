@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SmartBlocker")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+86ab613a6abf34c02a9bfe390b2def8ed21b2cf0")]
 [assembly: System.Reflection.AssemblyProductAttribute("SmartBlocker")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SmartBlocker")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
